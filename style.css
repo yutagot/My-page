@@ -97,6 +97,17 @@ h1{
 
 }
 
+h1 a,
+h1 a:visited {
+    color: inherit;          /* 元のh1の色（#222）をそのまま引き継ぐ */
+    text-decoration: none;   /* 下線を消す */
+    transition: .25s;        /* ナビバーと同じ滑らかな色変化 */
+}
+
+h1 a:hover {
+    color: #13ADB5;          /* マウスを乗せたときにサイトのテーマカラーにする */
+}
+
 .subtitle{
 
     font-size:1.25rem;
